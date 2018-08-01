@@ -17,3 +17,5 @@ The system is broken into two main components, one to convert pptx to obf, and t
 * Process
 
 Note that the architecture adopts the principles of [4+1](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model), although currently no Development view is provided as this is contained in the Physical and Logical.
+
+The source architecture diagrams are created in draw.io, [here](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&page=1#G1khlaQ706S8m1hSBCrE_AAi-Qlz1BehVs)
