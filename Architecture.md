@@ -2,7 +2,7 @@ The Open Voice Factory’s architecture is effectively that of a compiler – wi
 
 The python front end relies heavily on the open source library python-pptx, which we paid some code bounties to improve. The intermediate form that is created is (now) the Open Board Format, an (JSON-based) open source effort to improve speech aid compatibility that we are supporting. Our javascript is currently undergoing a large rewrite but is currently very low tech. Speech synthesis is provide by Google for the online version. 
 
-A description of the functionality of the system is here
+A description of the functionality of the system is [here](https://github.com/eQualityTime/TheOpenVoiceFactory/wiki/OpenVoiceFactory-Requirements)
 
 The system is broken into two main components, one to convert pptx to obf, and the other to display obf and deliver the board functionality.
 
