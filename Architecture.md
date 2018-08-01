@@ -5,6 +5,7 @@ The python front end relies heavily on the open source library python-pptx, whic
 A description of the functionality of the system is here
 
 The system is broken into two main components, one to convert pptx to obf, and the other to display obf and deliver the board functionality.
+
 **Upload Architecture:**
 * Physical/Deployment
 * Logical
@@ -15,4 +16,4 @@ The system is broken into two main components, one to convert pptx to obf, and t
 * Logical
 * Process
 
-Note that the architecture adopts the principles of `[4+1](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model)`, although currently no Development view is provided as this is contained in the Physical and Logical.
+Note that the architecture adopts the principles of [4+1](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model), although currently no Development view is provided as this is contained in the Physical and Logical.
