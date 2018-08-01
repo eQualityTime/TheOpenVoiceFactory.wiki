@@ -1,0 +1,1 @@
+![Logical Architecture for Display](https://github.com/eQualityTime/TheOpenVoiceFactory/blob/ovfinput/Architecture/Display-Logical.jpg)
