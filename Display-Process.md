@@ -1,0 +1,1 @@
+![Process architecture for Display](https://github.com/eQualityTime/TheOpenVoiceFactory/blob/ovfinput/Architecture/Display-Process.jpg)
