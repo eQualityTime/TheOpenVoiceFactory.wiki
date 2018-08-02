@@ -32,6 +32,7 @@ The second diagram is the source of the success criteria that CAST evaluate us a
 
 
 # Plan
+- [ ] [Submit the initial form](https://github.com/eQualityTime/Public/issues/23) 
 - [ ] [Recruit stakeholders](https://github.com/eQualityTime/Public/issues/11)
 - [ ] Produce 6 month update form
 - [ ] Produce final report 
