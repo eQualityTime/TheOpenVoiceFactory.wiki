@@ -1,0 +1,1 @@
+![Upload-Physical](https://github.com/eQualityTime/TheOpenVoiceFactory/blob/ovfinput/Architecture/Upload-Physical.jpg)
