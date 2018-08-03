@@ -1,4 +1,5 @@
 This page outlines the high level requirements of the Open Voice Factory product.
+
 As a user I want to create a board in powerpoint which can be compiled into an AAC board so that I can use the board to assist with my communication.
 _Note that one person may create a board for some other person to use.  Also ‘create’ here also means edit._
 
