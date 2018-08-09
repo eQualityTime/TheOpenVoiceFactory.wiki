@@ -17,3 +17,4 @@ The current roadmap is:
 * Medical Device Registration submitted: (project TBC) 
 * Sprints for Comic relief.
 
+A visual version of the roadmap is [here](https://docs.google.com/spreadsheets/d/1LhxRgpai2V81J0bDuiULLEfngxrJ050ljg3rrjk0DHg/edit?usp=sharing)
