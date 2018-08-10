@@ -20,3 +20,7 @@ As a user I want to initiate scanning of each cell on the board so that I can in
 As a user I want the words I have selected to be spoken so that I can communicate with other people
 
 As a user I want the system to run from a browser so that I can use the system on a large range of different devices
+
+As a product owner I want us to produce software for the most common sizes of interface (5x5 and 4x4) so we help the most people.  Size information from [this publication](http://aclweb.org/anthology/W14-1901)
+
+
