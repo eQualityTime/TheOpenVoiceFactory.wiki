@@ -29,6 +29,23 @@ This project focuses user research (user in this case being both the 'end-user',
 
 The second diagram is the source of the success criteria that CAST evaluate us against (in some sense) in [Fusebox](http://app.fusebox.org.uk/?t=1h9R1u2zQ-yOMycxLEUPBwYXMVLX3tjP3B4b9Se7gIRA). 
 
+# Budget
+
+| Title | amount | 
+| --- | --- | 
+| Software Engineer 0.5FTE                                                       | £6,875.00  |
+| Project Manager 0.5FTE                                                         | £21,091.00 |
+| Core costs - including Office costs and administration                         | £3,500.00  |
+| Accountants fees                                                               | £700.00    |
+| Transport                                                                      | £400.00    |
+| Publicity                                                                      | £2,937.00  |
+| Transport                                                                      | £400.00    |
+| Server Costs                                                                   | £150.00    |
+| Code bounties for open APIs used                                               | £3,000.00  |
+| Interface Designer                                                             | £3,000.00  |
+| Focus Group review                                                             | £2,000.00  |
+| --- | --- | 
+| Total                                                                          | £44,053.00 |
 
 
 # Plan
