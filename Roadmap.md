@@ -13,6 +13,7 @@ The roadmap is the responsibility of the Product Owner, which on this project is
 
 The current roadmap is: 
 
+* Bring the production server up to date with master branch: https://github.com/eQualityTime/TheOpenVoiceFactory/issues/97
 * Adding OBF support: https://github.com/eQualityTime/TheOpenVoiceFactory/projects/2
 * Medical Device Registration submitted: (project TBC) 
 * Sprints for Comic relief.
