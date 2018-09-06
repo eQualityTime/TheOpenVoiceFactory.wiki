@@ -12,7 +12,7 @@ From the [prize website](https://challenge-prizes.essex.gov.uk/challenge-dementi
 # eQuality Time has been choosen as one of the finalists. 
 From the getting started day: 
 
-![Group shot of dementia finalists](https://challenge-prizes.essex.gov.uk/media/1105/img_2597.jpg)
+![Group shot of dementia finalists](https://challenge-prizes.essex.gov.uk/media/1105/img_2597.jpg){:height="50%" width="50%"}
 
 
 # Our idea 
