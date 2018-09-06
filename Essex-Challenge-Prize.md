@@ -12,7 +12,7 @@ From the [prize website](https://challenge-prizes.essex.gov.uk/challenge-dementi
 # eQuality Time has been choosen as one of the finalists. 
 From the getting started day: 
 
-![Group shot of dementia finalists](https://challenge-prizes.essex.gov.uk/media/1105/img_2597.jpg){:height="50%" width="50%"}
+![Group shot of dementia finalists](https://challenge-prizes.essex.gov.uk/media/1105/img_2597.jpg)
 
 
 # Our idea 
@@ -32,8 +32,8 @@ People with dementia have been listed as a population who would potentially bene
 * [Our Dropbox Directory](https://www.dropbox.com/sh/fgv2az9w7r6nnzl/AAAclpuZd9DSyTpzDfmQwKyVa?dl=0) contains the draft boards, draft reports and other useful content.  
 
 # Projects 
-* Create Design 
-* User testing 
+* [Create Design](https://github.com/eQualityTime/Public/issues/19)
+* User testing
 * Write Buisness Case
 
 # Budget 
