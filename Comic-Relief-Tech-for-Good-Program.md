@@ -53,4 +53,4 @@ The second diagram is the source of the success criteria that CAST evaluate us a
 - [ ] [Recruit stakeholders](https://github.com/eQualityTime/Public/issues/11)
 - [ ] Produce 6 month update form
 - [ ] Produce final report 
-- [ ] Have approved money plan in place. 
+- [ ] [Have approved money plan in place](https://github.com/eQualityTime/Public/issues/30)
