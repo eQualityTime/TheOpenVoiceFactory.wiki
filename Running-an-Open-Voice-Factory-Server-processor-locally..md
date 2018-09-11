@@ -16,6 +16,6 @@ To run the tests (takes a while, lots of regression)
 
 To generate a communication aid from the command line you want: 
 
-`./localcreate.sh nameoftemplate.pptx 5'
+`./localcreate.sh nameoftemplate.pptx 5`
 
 (assuming it's a 5 by 5 template) 
