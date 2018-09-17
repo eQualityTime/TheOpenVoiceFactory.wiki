@@ -13,9 +13,10 @@ The roadmap is the responsibility of the Product Owner, which on this project is
 
 The current roadmap is: 
 
-* Bring the production server up to date with master branch: https://github.com/eQualityTime/TheOpenVoiceFactory/issues/97
-* Adding OBF support: https://github.com/eQualityTime/TheOpenVoiceFactory/projects/2
-* Medical Device Registration submitted: (project TBC) 
-* Sprints for Comic relief.
+| Release                     | Project                                                        | 'Release After' date |
+|-----------------------------|----------------------------------------------------------------|----------------------|
+| Sync with server            | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/3 |  1st October 2018    |
+| OBF Support                 | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/2 |  19th October 2018   |
+| Medical Device Registration | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/1 | 31st October 2018    |
 
 A visual version of the roadmap is [here](https://docs.google.com/spreadsheets/d/1LhxRgpai2V81J0bDuiULLEfngxrJ050ljg3rrjk0DHg/edit?usp=sharing)
