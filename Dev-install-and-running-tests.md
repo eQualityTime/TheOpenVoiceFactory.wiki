@@ -9,6 +9,8 @@ Commands used by Joe to get the OVF server running on his brand new local machin
 `pip install mock --user`
 `pip install python-pptx --user`
 
+
+# Python Tests
 To run the tests (takes a while, lots of regression) 
 
 `cd tests `
@@ -19,3 +21,15 @@ To generate a communication aid from the command line you want:
 `./localcreate.sh nameoftemplate.pptx 5`
 
 (assuming it's a 5 by 5 template) 
+
+# Javascript Tests 
+We're using Karma.  The commands needed to get this working on a fresh clone on Joe's Desktop were: 
+
+cd templates/javascript
+
+`npm install karma --save-dev`
+`npm install karma-jasmine`
+`npm install karma-firefox-launcher`
+
+...and then to run from the same directory.  
+`karma start ovf.conf.js `
