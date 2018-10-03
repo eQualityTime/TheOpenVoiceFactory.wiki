@@ -16,7 +16,7 @@ The current roadmap is:
 | Release                     | Project                                                        | 'Release After' date |
 |-----------------------------|----------------------------------------------------------------|----------------------|
 | Sync with server            | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/3 |  1st October 2018    |
-| OBF Support                 | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/2 |  19th October 2018   |
-| Medical Device Registration | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/1 | 31st October 2018    |
+| OBF Support                 | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/2 |  12th October 2018   |
+| Medical Device Registration | https://github.com/eQualityTime/TheOpenVoiceFactory/projects/1 | 19th October 2018    |
 
 A visual version of the roadmap is [here](https://docs.google.com/spreadsheets/d/1LhxRgpai2V81J0bDuiULLEfngxrJ050ljg3rrjk0DHg/edit?usp=sharing)
