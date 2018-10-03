@@ -36,6 +36,8 @@ cd templates/javascript
 
 `npm install karma-firefox-launcher`
 
+`npm install jasmine-core`
+
 ...and then to run from the same directory.  
 
 `karma start ovf.conf.js `
