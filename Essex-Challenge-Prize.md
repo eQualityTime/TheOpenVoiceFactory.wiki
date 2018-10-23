@@ -30,11 +30,13 @@ People with dementia have been listed as a population who would potentially bene
 
 # Resources 
 * [Our Dropbox Directory](https://www.dropbox.com/sh/fgv2az9w7r6nnzl/AAAclpuZd9DSyTpzDfmQwKyVa?dl=0) contains the draft boards, draft reports and other useful content.  
+* [Blogs written for the Prize](https://twitter.com/Essex_CC/status/1054409689046376448)
 
 # Projects 
 * [Create Design](https://github.com/eQualityTime/Public/issues/19) (Complete!)
 * [User testing](https://github.com/eQualityTime/Public/issues/41)
 * [Write Buisness Case](https://github.com/eQualityTime/Public/issues/42)
+* [Create video](https://github.com/eQualityTime/Public/issues/46) 
 
 # Budget 
 £5,000 - some spending information required. 
