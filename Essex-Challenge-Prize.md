@@ -41,3 +41,6 @@ People with dementia have been listed as a population who would potentially bene
 # Budget 
 £5,000 - some spending information required. 
 
+# Pitch 
+The pitch for the main prize was given 20th Novemember. Some feedback is expected by email, Prize winner to be revealed on the 27th Novemember.  Will update if it is us.  
+
